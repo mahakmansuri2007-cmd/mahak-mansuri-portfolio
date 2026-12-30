@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mahak Mansuri | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+  <a href="#" onclick="showPage('home')">Home</a>
+ <a href="#" onclick="showPage('about')">About</a>
+ <a href="#" onclick="showPage('skills')">Skills</a>
+ <a href="#" onclick="showPage('projects')">Projects</a>
+  <a href="#" onclick="showPage('certificates')">Certificates</a>
+<a href="#" onclick="showPage('contact')">Contact</a>
+</nav>
+  <header id="home">
+    <h1>Mahak Mansuri</h1>
+    <p>B.Tech CSE Student | Web Developer</p>
+  <h2>Welcome to Mahak Portfolio</h2>
+</header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>Hello, I am Mahak Mansuri. I am a third year B.Tech CSE student learning web development and I love creating beautiful websites.</p>
+  </section>
+
+  <section id="skills">
+    <h2>My Skills</h2>
+    <ul>
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>Python</li>
+      <li>C</li>
+      <li>C++</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Currently Learning</h2>
+    <div class="project">
+      <h3>JavaScript</h3>
+      <p>I am currently learning JavaScript to make my websites interactive.</p>
+    </div>
+  </section>
+  <section id="projects">
+    <h2>My Projects</h2>
+   <div class="project"></div> 
+    <h3>Portfolio Website</h3>
+      <p>This portfolio is my first project, made using HTML and CSS.</p>
+   <h3>Education System</h3>
+   <p>A C++ project to manage student records, marks and results.</p>
+    </div>
+  </section>
+<section id="certificates">
+    <h2>My Certificates</h2>
+<img src="images/css.jpeg" alt="CSS Certificate" width="300">
+<img src="images/html.jpeg" alt="HTML Certificate" width="300">
+<img src="images/java.jpeg" alt="Java Certificate" width="300">
+<img src="images/javascript.jpeg" alt="JavaScript Certificate" width="300">
+<img src="images/python.jpeg" alt="Python Certificate" width="300">
+<a href="images/linux.pdf" target="_blank">Linux Certificate</a>
+</section>
+  <section id="contact">
+    <h2>Contact Me</h2>
+ <a href="mailto:mahakmansuri2007@gmail.com" class="btn">Email Me</a>
+</section>
+
+  <footer>
+    <p>Made by Mahak Mansuri</p>
+  </footer>
+<script>
+function showPage(id) {
+    document.querySelectorAll('header, section').forEach(function(page) {
+        page.style.display = 'none';
+    });
+    document.getElementById(id).style.display = 'block';
+}
+showPage('home');
+</script>
+</body>
+</html>
